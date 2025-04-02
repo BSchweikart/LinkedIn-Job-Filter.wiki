@@ -35,7 +35,3 @@ for future pages to be added
 ## Disclaimer
 
 Please note that the LinkedIn Promoted Hider is an independent browser extension and is not affiliated with or endorsed by LinkedIn.
-
----
-
-Feel free to adjust the text and formatting as needed. Remember to replace the bracketed placeholders with the actual links and information relevant to your extension. Let me know if you'd like me to help create content for any other pages in your wiki!
