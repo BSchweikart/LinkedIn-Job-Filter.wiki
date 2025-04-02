@@ -17,6 +17,7 @@ Here's how to get started with the LinkedIn Promoted Hider extension:
 1. Enable **Developer Mode** (toggle in the top right).
 1. Click **Load Unpacked** and select the extension folder.
 1. The extension should now appear in your browser.
+
 **Usage:** Once installed, the extension works silently in the background. Simply navigate to LinkedIn as you normally would, and the extension will automatically hide promoted content.
 
 ## Options
